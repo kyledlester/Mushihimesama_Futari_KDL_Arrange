@@ -64,3 +64,4 @@ Desktop patchers such as Floating IPS or Lunar IPS work, and so do browser patch
 
 - Everything is designed to stay compatible with real CV1000 hardware and has been tested on MiSTer.
 - Mushihime-Sama Futari and Ketsui are © CAVE. This is an unofficial fan modification, not affiliated with or endorsed by CAVE, and contains no copyrighted game data.
+- Development of this mod was AI-assisted, however all systems, architecture, and design are my own.
