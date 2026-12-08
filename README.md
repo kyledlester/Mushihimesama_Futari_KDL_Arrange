@@ -10,10 +10,11 @@ This repository contains **no game data**: only IPS patches, a build script and 
 - **Chips instead of ambers.** Destroyed enemies drop Ketsui-style chips worth 1–5. The value depends on how close your ship was to the enemy when it died. If you happen to sit on top of the scoring pillars in stage 5...
 - **Stage-end bosses** drop nothing but 5s; however, these aren't added to the stage-end bonus.
 - **Meter (top left).** Chips add their value to it. Dying sets it to 0, and a bomb halves it.
-- **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip (5,000 points each, +10 meter). Each use raises the max points needed by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500.
+- **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip (5,000 points each, +10 meter). Each use raises the max points needed by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500. Chain as many of these as you can for maximum scoring.
 - **End-of-stage tally.** It counts up your 1s–5s like Maniac's gems. A stage bonus ranks the five chip values by how many of each you collected; each value earns value × 30,000 / 15,000 / 10,000 / 5,000 / 2,500 by rank. Boss 5s don't count toward the tally.
 - **Extends** at 25,000,000 and 55,000,000.
 - **High scores** are saved as in the original game.
+- **Scoring extends** are awarded at 25,000,000 and 55,000,000 points.
 
 ## You need
 
