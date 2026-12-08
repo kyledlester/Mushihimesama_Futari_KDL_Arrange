@@ -1,20 +1,19 @@
 # Mushihime-Sama Futari KDL Arrange
 
-A gameplay mod of **Mushihime-Sama Futari Ver 1.5** (CAVE, 2006) that brings Ketsui-style chip scoring to Futari. It runs on original CV1000 hardware, on MiSTer (ikacore_CV1k) and in MAME. ROM file sizes are unchanged.
+A gameplay mod of **Mushihimesama Futari Ver 1.5** (CAVE, 2006) that brings Ketsui-style chip scoring to Futari. It runs on original CV1000 hardware, on MiSTer (ikacore_CV1k) and in MAME. ROM file sizes are unchanged.
 
 This repository contains **no game data**: only IPS patches, a build script and a MiSTer `.mra`. You need your own copy of the MAME `futari15` set.
 
 ## What's different
 
 - **Arrange mode** (built on Maniac) is the only mode on the mode-select screen.
-- **Chips instead of ambers.** Destroyed enemies drop Ketsui-style chips worth 1–5. The value depends on how close your ship was to the enemy (1: 131 px or more, 2: 111–130, 3: 91–110, 4: 76–90, 5: 75 or less). Every chip from one kill or bullet cancel shares one value, locked in at the kill.
-- **Stage-end bosses** drop nothing but 5s.
+- **Chips instead of ambers.** Destroyed enemies drop Ketsui-style chips worth 1–5. The value depends on how close your ship was to the enemy (1: 131 px or more, 2: 111–130, 3: 91–110, 4: 76–90, 5: 75 or less).
+- **Stage-end bosses** drop nothing but 5s; however, these aren't added to the stage-end bonus.
 - **Meter (top left).** Chips add their value to it. Dying sets it to 0, and a bomb halves it.
-- **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip for 96 frames (5,000 points each, +10 meter). Each use raises the full point by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500. A character voice plays when the meter turns green and on each cancel.
+- **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip (5,000 points each, +10 meter). Each use raises the max points needed by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500.
 - **End-of-stage tally.** It counts up your 1s–5s like Maniac's gems. A stage bonus ranks the five chip values by how many of each you collected; each value earns value × 30,000 / 15,000 / 10,000 / 5,000 / 2,500 by rank. Boss 5s don't count toward the tally.
 - **Extends** at 25,000,000 and 55,000,000.
-- **Attract mode** shows the Arrange ranking only. High scores are saved as in the original game.
-- Title-screen badge, boot text and labels are updated.
+- **High scores** are saved as in the original game.
 
 ## You need
 
@@ -57,12 +56,11 @@ Desktop patchers such as Floating IPS or Lunar IPS work, and so do browser patch
 
 **MiSTer (ikacore_CV1k):** copy `futari15kdl.zip` to `games/mame/` and `Mushihime-Sama Futari KDL Arrange.mra` to `_Arcade/`.
 
-**MAME:** use the patched files in place of the originals in a `futari15` set. MAME reports wrong checksums and runs it anyway.
+**MAME:** use the patched files in place of the originals in a `futari15` set. MAME reports wrong checksums and runs it anyway; you may need to run via command prompt to bypass the checksum error.
 
-**Original hardware:** program the patched `futari15_u4`, `u23` and `u24` in place of the originals.
+**Original hardware:** program the patched `futari15_u4`, `u23` and `u24` in place of the originals; this has not been tested yet.
 
 ## Notes
 
 - Everything is designed to stay compatible with real CV1000 hardware and has been tested on MiSTer.
-- The patches contain the mod's own code and graphics, chip artwork and the chip pickup sound adapted from Ketsui, and a cancel "whoosh" sound effect. They contain no data from Futari itself.
-- Mushihime-Sama Futari and Ketsui are © CAVE. This is an unofficial fan modification, not affiliated with or endorsed by CAVE.
+- Mushihime-Sama Futari and Ketsui are © CAVE. This is an unofficial fan modification, not affiliated with or endorsed by CAVE, and contains no copyrighted game data.
