@@ -13,7 +13,6 @@ This repository contains **no game data**: only IPS patches, a build script and 
 - **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip (5,000 points each, +10 meter). Each use raises the max points needed by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500. Chain as many of these as you can for maximum scoring.
 - **End-of-stage tally.** It counts up your 1s–5s like Maniac's gems. A stage bonus ranks the five chip values by how many of each you collected; each value earns value × 30,000 / 15,000 / 10,000 / 5,000 / 2,500 by rank. Boss 5s don't count toward the tally, and 10s award no extra end-of-stage bonus.
 - **Chips are scored** at 100 for 1s, 200 for 2s, 300 for 3s, 400 for 4s, 1000 for 5s, and 5000 for 10s.
-- **Extends** at 25,000,000 and 55,000,000.
 - **High scores** are saved as in the original game.
 - **Scoring extends** are awarded at 25,000,000 and 55,000,000 points.
 
