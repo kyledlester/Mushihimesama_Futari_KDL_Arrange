@@ -7,7 +7,7 @@ This repository contains **no game data**: only IPS patches, a build script and 
 ## What's different
 
 - **Arrange mode** (built on Maniac) is the only mode on the mode-select screen.
-- **Chips instead of ambers.** Destroyed enemies drop Ketsui-style chips worth 1–5. The value depends on how close your ship was to the enemy (1: 131 px or more, 2: 111–130, 3: 91–110, 4: 76–90, 5: 75 or less).
+- **Chips instead of ambers.** Destroyed enemies drop Ketsui-style chips worth 1–5. The value depends on how close your ship was to the enemy when it died. If you happen to sit on top of the scoring pillars in stage 5...
 - **Stage-end bosses** drop nothing but 5s; however, these aren't added to the stage-end bonus.
 - **Meter (top left).** Chips add their value to it. Dying sets it to 0, and a bomb halves it.
 - **Button 4.** When the meter is full (green), Button 4 resets it and turns every bullet on screen into a "10" chip (5,000 points each, +10 meter). Each use raises the max points needed by 500 (2,500 → 3,000 → 3,500 …), and dying resets it to 2,500.
