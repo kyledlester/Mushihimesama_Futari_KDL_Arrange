@@ -1,5 +1,7 @@
 # Mushihime-Sama Futari KDL Arrange
 
+Preview video: https://youtu.be/beVt7kcr04c
+
 A gameplay mod of **Mushihimesama Futari Ver 1.5** (CAVE, 2006) that brings Ketsui-style chip scoring to Futari. It runs on original CV1000 hardware, on MiSTer (ikacore_CV1k) and in MAME. ROM file sizes are unchanged.
 
 This repository contains **no game data**: only IPS patches, a build script and a MiSTer `.mra`. You need your own copy of the MAME `futari15` set.
